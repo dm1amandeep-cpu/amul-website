@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amul Kool Gold – Exotic Rose Flavour</title>
+  <meta name="description" content="Experience the magic of Amul Kool Gold Exotic Rose Flavour — a refreshing blend of rich milk and delicate rose." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&family=Hanken+Grotesk:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-secondary":"#ffffff","surface-container":"#f6ebf1","on-primary-fixed-variant":"#85145a","on-surface":"#1f1a1e","tertiary-container":"#c99370","on-error-container":"#93000a","tertiary-fixed":"#ffdcc7","secondary-fixed-dim":"#e4c366","on-secondary-fixed":"#241a00","surface-bright":"#fff7fa","on-secondary-fixed-variant":"#584400","primary-fixed-dim":"#ffafd3","tertiary-fixed-dim":"#f5ba95","error-container":"#ffdad6","on-secondary-container":"#796006","surface":"#fff7fa","on-tertiary":"#ffffff","surface-dim":"#e2d7dd","secondary-fixed":"#ffe08c","inverse-surface":"#342f33","on-tertiary-container":"#522d12","surface-tint":"#a43073","outline":"#87717a","on-error":"#ffffff","background":"#fff7fa","tertiary":"#815436","primary-fixed":"#ffd8e7","surface-container-lowest":"#ffffff","on-primary":"#ffffff","inverse-primary":"#ffafd3","surface-container-low":"#fcf1f7","on-primary-container":"#6d0047","outline-variant":"#dac0c9","secondary-container":"#ffdc7d","on-surface-variant":"#544249","on-tertiary-fixed-variant":"#663d21","inverse-on-surface":"#f9eef4","error":"#ba1a1a","secondary":"#745b01","surface-container-high":"#f0e5eb","on-tertiary-fixed":"#311300","on-primary-fixed":"#3d0026","surface-variant":"#eae0e6","on-background":"#1f1a1e","primary-container":"#f472b6","primary":"#a43073","surface-container-highest":"#eae0e6"},borderRadius:{DEFAULT:"0.25rem",lg:"0.5rem",xl:"0.75rem",full:"9999px"},spacing:{"section-gap":"80px",gutter:"24px",base:"8px","container-max":"1280px","margin-mobile":"16px","margin-desktop":"64px"},fontFamily:{"body-md":["Plus Jakarta Sans"],"label-md":["Hanken Grotesk"],"body-lg":["Plus Jakarta Sans"],"headline-lg":["Hanken Grotesk"],"label-sm":["Hanken Grotesk"],"headline-lg-mobile":["Hanken Grotesk"],"headline-md":["Hanken Grotesk"]},fontSize:{"body-md":["16px",{lineHeight:"24px",fontWeight:"400"}],"label-md":["14px",{lineHeight:"20px",letterSpacing:"0.05em",fontWeight:"600"}],"body-lg":["18px",{lineHeight:"28px",fontWeight:"400"}],"headline-lg":["48px",{lineHeight:"56px",letterSpacing:"-0.02em",fontWeight:"700"}],"label-sm":["12px",{lineHeight:"16px",fontWeight:"500"}],"headline-lg-mobile":["32px",{lineHeight:"40px",letterSpacing:"-0.01em",fontWeight:"700"}],"headline-md":["24px",{lineHeight:"32px",fontWeight:"600"}]}}}}</script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --rose: #e8527a;
+      --rose-light: #f9c6d4;
+      --gold: #c9a84c;
+      --cream: #fff8f2;
+      --dark: #1a0a10;
+    }
+
+    html { scroll-behavior: auto; }
+
+    body {
+      background: #f5c2ce;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+      color: var(--dark);
+    }
+
+    /* ── NAV ─────────────────────────────────────────── */
+    #main-nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 200;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 clamp(1.2rem, 4vw, 3.5rem);
+      background: transparent;
+      transition: background 0.45s ease, backdrop-filter 0.45s ease,
+                  box-shadow 0.45s ease;
+    }
+    #main-nav.solid {
+      background: rgba(255, 247, 250, 0.82);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow: 0 1px 0 rgba(164, 48, 115, 0.08);
+    }
+    .nav-logo-text {
+      font-family: 'Hanken Grotesk', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #fff;
+      transition: color 0.4s ease;
+      text-decoration: none;
+    }
+    #main-nav.solid .nav-logo-text { color: #a43073; }
+    .nav-logo-text em {
+      font-style: normal;
+      color: #f9c6d4;
+      transition: color 0.4s ease;
+    }
+    #main-nav.solid .nav-logo-text em { color: #c9a84c; }
+
+    .nav-links-list {
+      display: flex;
+      list-style: none;
+      gap: 0.25rem;
+    }
+    .nav-links-list a {
+      display: block;
+      padding: 0.45rem 1rem;
+      font-family: 'Hanken Grotesk', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.75);
+      text-decoration: none;
+      border-radius: 50px;
+      transition: color 0.25s, background 0.25s;
+    }
+    .nav-links-list a:hover {
+      color: #fff;
+      background: rgba(255,255,255,0.1);
+    }
+    .nav-links-list a.active {
+      color: #fff;
+      background: rgba(255,255,255,0.15);
+    }
+    #main-nav.solid .nav-links-list a {
+      color: #544249;
+    }
+    #main-nav.solid .nav-links-list a:hover {
+      color: #a43073;
+      background: rgba(164,48,115,0.07);
+    }
+    #main-nav.solid .nav-links-list a.active {
+      color: #a43073;
+      background: rgba(164,48,115,0.1);
+    }
+    .nav-cta {
+      font-family: 'Hanken Grotesk', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0.5rem 1.4rem;
+      border-radius: 50px;
+      border: 1.5px solid rgba(255,255,255,0.5);
+      color: #fff;
+      background: transparent;
+      cursor: pointer;
+      transition: background 0.25s, color 0.25s, border-color 0.25s, transform 0.2s;
+    }
+    .nav-cta:hover {
+      background: rgba(255,255,255,0.15);
+      transform: translateY(-1px);
+    }
+    #main-nav.solid .nav-cta {
+      border-color: #a43073;
+      color: #a43073;
+    }
+    #main-nav.solid .nav-cta:hover {
+      background: #a43073;
+      color: #fff;
+    }
+    /* Mobile hamburger */
+    .nav-hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+      background: none;
+      border: none;
+    }
+    .nav-hamburger span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: #fff;
+      border-radius: 2px;
+      transition: background 0.3s;
+    }
+    #main-nav.solid .nav-hamburger span { background: #a43073; }
+    @media (max-width: 768px) {
+      .nav-links-list { display: none; }
+      .nav-cta { display: none; }
+      .nav-hamburger { display: flex; }
+    }
+
+    /* ── LOADER ─────────────────────────────────── */
+    #loader {
+      position: fixed;
+      inset: 0;
+      background: #1a0a10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      transition: opacity 0.8s ease, visibility 0.8s ease;
+    }
+    #loader.hidden { opacity: 0; visibility: hidden; }
+
+    .loader-brand {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 900;
+      color: #fff;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.3rem;
+    }
+    .loader-brand span { color: var(--gold); }
+
+    .loader-sub {
+      font-size: 0.8rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: #e8b4c0;
+      margin-bottom: 2.5rem;
+    }
+
+    .loader-bar-track {
+      width: min(320px, 70vw);
+      height: 3px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+    .loader-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--rose), var(--gold));
+      border-radius: 99px;
+      width: 0%;
+      transition: width 0.1s linear;
+    }
+    .loader-pct {
+      margin-top: 1rem;
+      font-size: 0.75rem;
+      color: #c9a8b2;
+      letter-spacing: 0.15em;
+    }
+
+    /* ── NAV ─────────────────────────────────────── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 1.2rem 2.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: background 0.4s ease, backdrop-filter 0.4s ease;
+    }
+    nav.scrolled {
+      background: rgba(26, 10, 16, 0.75);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+    .nav-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      font-weight: 900;
+      color: #fff;
+      text-shadow: 0 2px 12px rgba(0,0,0,0.4);
+    }
+    .nav-logo span { color: var(--gold); }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a {
+      color: rgba(255,255,255,0.85);
+      text-decoration: none;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--gold); }
+
+    /* ── HERO TOP TITLE (fades out at 30% scroll) ── */
+    .hero-top-overlay {
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: clamp(5rem, 10vh, 8rem);
+      pointer-events: none;
+      z-index: 10;
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .hero-top-overlay.fade-out {
+      opacity: 0;
+      transform: translateY(-24px);
+    }
+    .hero-top-title {
+      font-family: 'Hanken Grotesk', sans-serif;
+      font-size: clamp(2.8rem, 7vw, 6rem);
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: -0.02em;
+      line-height: 1;
+      text-align: center;
+      text-shadow: 0 4px 32px rgba(26,10,16,0.55);
+      margin-bottom: 0.5rem;
+    }
+    .hero-top-title em {
+      color: #f9c6d4;
+      font-style: normal;
+    }
+    .hero-top-sub {
+      font-family: 'Hanken Grotesk', sans-serif;
+      font-size: clamp(0.85rem, 1.8vw, 1.1rem);
+      font-weight: 500;
+      color: rgba(255,255,255,0.78);
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      text-align: center;
+      text-shadow: 0 2px 12px rgba(26,10,16,0.4);
+    }
+
+    /* ── HERO / CANVAS SECTION ───────────────────── */
+    #canvas-scroll-container {
+      position: relative;
+      height: 600vh; /* tall scroll = many frames */
+    }
+
+    #sticky-canvas-wrapper {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    #hero-canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* ── HERO OVERLAY TEXT ───────────────────────── */
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      padding-bottom: 6vh;
+      pointer-events: none;
+    }
+
+    .hero-tagline {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 6vw, 5rem);
+      font-weight: 900;
+      color: #fff;
+      text-align: center;
+      line-height: 1.1;
+      text-shadow: 0 4px 30px rgba(100,20,40,0.5);
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+      max-width: 700px;
+      padding: 0 1rem;
+    }
+    .hero-tagline.visible { opacity: 1; transform: translateY(0); }
+    .hero-tagline em { color: var(--gold); font-style: normal; }
+
+    .hero-sub {
+      margin-top: 1rem;
+      font-size: clamp(0.8rem, 1.5vw, 1rem);
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.75);
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.8s ease 0.2s, transform 0.8s ease 0.2s;
+    }
+    .hero-sub.visible { opacity: 1; transform: translateY(0); }
+
+    .scroll-hint {
+      position: absolute;
+      bottom: 2.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      color: rgba(255,255,255,0.6);
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      animation: fadeInUp 1.2s ease 1.5s both;
+    }
+    .scroll-hint-arrow {
+      width: 24px;
+      height: 40px;
+      border: 2px solid rgba(255,255,255,0.4);
+      border-radius: 12px;
+      position: relative;
+    }
+    .scroll-hint-dot {
+      position: absolute;
+      top: 6px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 4px;
+      height: 4px;
+      background: rgba(255,255,255,0.8);
+      border-radius: 50%;
+      animation: scrollDot 1.8s ease infinite;
+    }
+
+    /* ── PROGRESS BAR ────────────────────────────── */
+    #scroll-progress {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--rose), var(--gold));
+      z-index: 200;
+      width: 0%;
+      transition: width 0.05s linear;
+    }
+
+    /* ── FRAME COUNTER ───────────────────────────── */
+    #frame-counter {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      font-size: 0.65rem;
+      letter-spacing: 0.15em;
+      color: rgba(255,255,255,0.35);
+      z-index: 50;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* ── CONTENT SECTIONS BELOW ──────────────────── */
+    .section {
+      position: relative;
+      background: var(--cream);
+      overflow: hidden;
+    }
+
+
+
+    /* ── ANIMATIONS ──────────────────────────────── */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateX(-50%) translateY(16px); }
+      to   { opacity: 1; transform: translateX(-50%) translateY(0); }
+    }
+    @keyframes scrollDot {
+      0%   { top: 6px; opacity: 1; }
+      80%  { top: 24px; opacity: 0; }
+      100% { top: 6px; opacity: 0; }
+    }
+
+
+
+    @media (max-width: 640px) {
+      nav { padding: 1rem 1.2rem; }
+      .nav-links { display: none; }
+      #frame-counter { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── LOADER ──────────────────────────────────────── -->
+<div id="loader">
+  <p class="loader-brand">Amul <span>Kool</span></p>
+  <p class="loader-sub">Gold · Exotic Rose Flavour</p>
+  <div class="loader-bar-track">
+    <div class="loader-bar-fill" id="loader-fill"></div>
+  </div>
+  <p class="loader-pct" id="loader-pct">0%</p>
+</div>
+
+<!-- ── SCROLL PROGRESS ─────────────────────────────── -->
+<div id="scroll-progress"></div>
+
+<!-- ── NAV removed — microsite nav injected below after animation ── -->
+
+<!-- ── STICKY TRANSPARENT NAV ───────────────────────────────────── -->
+<nav id="main-nav">
+  <a class="nav-logo-text" href="#top">Amul <em>Kool</em></a>
+
+  <ul class="nav-links-list">
+    <li><a href="#top"      data-section="top">Home</a></li>
+    <li><a href="#flavours" data-section="flavours">Flavours</a></li>
+    <li><a href="#benefits" data-section="benefits">Benefits</a></li>
+    <li><a href="#store"    data-section="store">Find Us</a></li>
+  </ul>
+
+  <button class="nav-cta" onclick="document.getElementById('store').scrollIntoView({behavior:'smooth'})">Order Now</button>
+  <button class="nav-hamburger" id="nav-ham" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ── HERO SCROLL SECTION ─────────────────────────── -->
+<div id="canvas-scroll-container">
+  <div id="sticky-canvas-wrapper">
+    <canvas id="hero-canvas"></canvas>
+
+    <!-- Top heading — fades out at 30% scroll -->
+    <div class="hero-top-overlay" id="hero-top-overlay">
+      <p class="hero-top-title">Amul <em>Kool</em></p>
+      <p class="hero-top-sub">The taste of India</p>
+    </div>
+
+    <!-- Text overlay (shown near end of animation) -->
+    <div class="hero-overlay">
+      <h1 class="hero-tagline" id="hero-tagline">
+        Taste the <em>Rose</em> Revolution
+      </h1>
+      <p class="hero-sub" id="hero-sub">Amul Kool Gold · Exotic Rose Flavour</p>
+    </div>
+
+    <!-- Scroll hint (shown at start) -->
+    <div class="scroll-hint" id="scroll-hint">
+      <div class="scroll-hint-arrow">
+        <div class="scroll-hint-dot"></div>
+      </div>
+      <span>Scroll to reveal</span>
+    </div>
+  </div>
+</div>
+
+<!-- ── FRAME COUNTER ───────────────────────────────── -->
+<div id="frame-counter">Frame 001 / 222</div>
+
+
+
+<script>
+  // ─── CONFIG ─────────────────────────────────────────────────────────
+  const TOTAL_FRAMES = 222;
+  const FRAME_DIR    = 'ezgif-4b161d7e926714b3-jpg/';
+
+  // ─── STATE ──────────────────────────────────────────────────────────
+  const images      = new Array(TOTAL_FRAMES);
+  let   loadedCount = 0;
+  let   currentFrame = 0;
+  let   rafId;
+
+  // ─── ELEMENTS ───────────────────────────────────────────────────────
+  const canvas      = document.getElementById('hero-canvas');
+  const ctx         = canvas.getContext('2d');
+  const loader      = document.getElementById('loader');
+  const loaderFill  = document.getElementById('loader-fill');
+  const loaderPct   = document.getElementById('loader-pct');
+  const progressBar = document.getElementById('scroll-progress');
+  const frameCounter= document.getElementById('frame-counter');
+  const scrollContainer = document.getElementById('canvas-scroll-container');
+  const heroTagline = document.getElementById('hero-tagline');
+  const heroSub     = document.getElementById('hero-sub');
+  const scrollHint  = document.getElementById('scroll-hint');
+  const heroTopOverlay = document.getElementById('hero-top-overlay');
+
+  // ─── CANVAS RESIZE ──────────────────────────────────────────────────
+  function resizeCanvas() {
+    canvas.width  = window.innerWidth;
+    canvas.height = window.innerHeight;
+    drawFrame(currentFrame);
+  }
+
+  // ─── DRAW FRAME ─────────────────────────────────────────────────────
+  function drawFrame(index) {
+    const img = images[index];
+    if (!img || !img.complete) return;
+
+    const cw = canvas.width, ch = canvas.height;
+    const iw = img.naturalWidth, ih = img.naturalHeight;
+
+    // cover fit
+    const scale = Math.max(cw / iw, ch / ih);
+    const dw = iw * scale, dh = ih * scale;
+    const dx = (cw - dw) / 2, dy = (ch - dh) / 2;
+
+    ctx.clearRect(0, 0, cw, ch);
+    ctx.drawImage(img, dx, dy, dw, dh);
+  }
+
+  // ─── LOAD ALL FRAMES ────────────────────────────────────────────────
+  function pad(n) { return String(n).padStart(3, '0'); }
+
+  function loadFrames() {
+    for (let i = 0; i < TOTAL_FRAMES; i++) {
+      const img = new Image();
+      img.src   = `${FRAME_DIR}ezgif-frame-${pad(i + 1)}.jpg`;
+      img.onload = () => {
+        loadedCount++;
+        const pct = Math.round((loadedCount / TOTAL_FRAMES) * 100);
+        loaderFill.style.width = pct + '%';
+        loaderPct.textContent  = pct + '%';
+
+        // Draw first frame once ready
+        if (i === 0) drawFrame(0);
+
+        if (loadedCount === TOTAL_FRAMES) onAllLoaded();
+      };
+      img.onerror = () => { loadedCount++; };
+      images[i] = img;
+    }
+  }
+
+  function onAllLoaded() {
+    setTimeout(() => {
+      loader.classList.add('hidden');
+      drawFrame(0);
+    }, 400);
+  }
+
+  // ─── SCROLL HANDLER ─────────────────────────────────────────────────
+  function onScroll() {
+    const rect       = scrollContainer.getBoundingClientRect();
+    const totalScroll = scrollContainer.offsetHeight - window.innerHeight;
+    const scrolled   = -rect.top;
+    const progress   = Math.min(Math.max(scrolled / totalScroll, 0), 1);
+
+    // Global progress bar (across full page)
+    const pageH    = document.body.scrollHeight - window.innerHeight;
+    const pageProgress = window.scrollY / pageH;
+    progressBar.style.width = (pageProgress * 100) + '%';
+
+    // Frame index
+    const frameIndex = Math.min(
+      Math.round(progress * (TOTAL_FRAMES - 1)),
+      TOTAL_FRAMES - 1
+    );
+
+    if (frameIndex !== currentFrame) {
+      currentFrame = frameIndex;
+      drawFrame(currentFrame);
+      frameCounter.textContent = `Frame ${pad(currentFrame + 1)} / ${TOTAL_FRAMES}`;
+    }
+
+    // Show hero text near the end of animation (last ~15%)
+    if (progress > 0.82) {
+      heroTagline.classList.add('visible');
+      heroSub.classList.add('visible');
+    } else {
+      heroTagline.classList.remove('visible');
+      heroSub.classList.remove('visible');
+    }
+
+    // Fade out top heading after 30% scroll
+    if (progress > 0.30) {
+      heroTopOverlay.classList.add('fade-out');
+    } else {
+      heroTopOverlay.classList.remove('fade-out');
+    }
+
+    // Hide scroll hint once user starts scrolling
+    if (progress > 0.03) {
+      scrollHint.style.opacity = '0';
+    } else {
+      scrollHint.style.opacity = '1';
+    }
+  }
+
+
+
+  // ─── INIT ────────────────────────────────────────────────────────────
+  resizeCanvas();
+  window.addEventListener('resize', resizeCanvas);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  loadFrames();
+
+  // ── NAV: solid background once past animation section ──────────────
+  const mainNav    = document.getElementById('main-nav');
+  const animSection = document.getElementById('canvas-scroll-container');
+  const navLinks   = document.querySelectorAll('.nav-links-list a[data-section]');
+  const sections   = [
+    { id: 'top',      el: animSection },
+    { id: 'flavours', el: null },
+    { id: 'benefits', el: null },
+    { id: 'store',    el: null },
+  ];
+  // Populate section EL refs after DOM ready
+  sections.forEach(s => { if (!s.el) s.el = document.getElementById(s.id); });
+
+  // Smooth scroll for nav links
+  document.querySelectorAll('.nav-links-list a[href]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) target.scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  function updateNav() {
+    const animBottom = animSection.getBoundingClientRect().bottom;
+    // Switch to solid when animation section leaves viewport top
+    if (animBottom <= 68) {
+      mainNav.classList.add('solid');
+    } else {
+      mainNav.classList.remove('solid');
+    }
+    // Active link highlighting
+    const scrollMid = window.scrollY + window.innerHeight * 0.45;
+    let active = 'top';
+    sections.forEach(s => {
+      if (s.el && s.el.offsetTop <= scrollMid) active = s.id;
+    });
+    navLinks.forEach(a => {
+      a.classList.toggle('active', a.dataset.section === active);
+    });
+  }
+  window.addEventListener('scroll', updateNav, { passive: true });
+  updateNav();
+</script>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- MICROSITE SECTIONS (from stitch_amul_cool_rose_microsite)       -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<!-- ── HOME CONTENT SECTION ── -->
+<div id="flavours" class="w-full bg-background font-body-md text-on-surface">
+  <!-- Trust / tagline strip -->
+  <div class="flex flex-col w-full relative overflow-hidden bg-gradient-to-b from-surface-bright to-surface-container-low py-section-gap">
+    <!-- Ambient background elements -->
+    <div class="absolute inset-0 pointer-events-none opacity-40">
+      <div class="absolute top-[-10%] right-[-10%] w-[60%] h-[60%] rounded-full bg-primary-fixed-dim blur-3xl mix-blend-multiply opacity-30 animate-[pulse_8s_ease-in-out_infinite]"></div>
+      <div class="absolute bottom-[-20%] left-[-10%] w-[70%] h-[70%] rounded-full bg-secondary-container blur-3xl mix-blend-multiply opacity-20 animate-[pulse_10s_ease-in-out_infinite_reverse]"></div>
+    </div>
+    <div class="max-w-container-max mx-auto px-margin-desktop w-full relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+        <!-- Typography / Content -->
+        <div class="lg:col-span-6 lg:col-start-1 flex flex-col items-start gap-6 relative z-20">
+          <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary-fixed/50 backdrop-blur-md shadow-sm">
+            <span class="material-symbols-outlined text-primary text-sm">local_florist</span>
+            <span class="font-label-sm text-label-sm text-on-primary-fixed-variant uppercase tracking-widest">New Flavor</span>
+          </div>
+          <h2 class="font-headline-lg text-headline-lg text-on-surface lg:text-[72px] lg:leading-[80px] tracking-tight">
+            Refreshment<br/>
+            <span class="text-primary italic font-light">in Every Sip</span>
+          </h2>
+          <p class="font-body-lg text-body-lg text-on-surface-variant max-w-md mt-2">
+            Experience the delicate essence of exotic rose blended perfectly with rich, creamy milk. A modern twist on a timeless indulgence.
+          </p>
+          <div class="mt-8 flex items-center gap-4">
+            <button class="bg-primary text-on-primary px-8 py-4 rounded-full font-label-md text-label-md hover:bg-on-primary-fixed-variant hover:-translate-y-1 transition-all duration-300 shadow-xl shadow-primary/20 flex items-center gap-2">
+              Discover More
+              <span class="material-symbols-outlined text-[18px]">arrow_right_alt</span>
+            </button>
+            <button class="px-8 py-4 rounded-full font-label-md text-label-md text-primary border border-primary/20 hover:bg-primary/5 transition-all duration-300">
+              Nutrition Info
+            </button>
+          </div>
+          <!-- Trust indicators -->
+          <div class="mt-12 flex items-center gap-6 opacity-70">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-tertiary">spa</span>
+              <span class="font-label-sm text-label-sm text-on-surface-variant">Real Rose Extract</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-tertiary">water_drop</span>
+              <span class="font-label-sm text-label-sm text-on-surface-variant">Pure Milk</span>
+            </div>
+          </div>
+        </div>
+        <!-- Product Showcase Image -->
+        <div class="lg:col-span-5 lg:col-start-8 relative mt-16 lg:mt-0 flex justify-center">
+          <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+            <div class="w-[80%] aspect-square bg-gradient-to-tr from-surface-container-highest to-surface rounded-full blur-2xl opacity-80"></div>
+            <div class="absolute w-[60%] h-[120%] bg-white/20 backdrop-blur-xl rounded-[40px] shadow-[0_8px_32px_rgba(164,48,115,0.1)] border border-white/50 -rotate-6 transform translate-y-12"></div>
+          </div>
+          <img alt="Amul Kool Exotic Rose Bottle" class="relative z-10 w-auto max-h-[600px] object-contain drop-shadow-[0_20px_40px_rgba(164,48,115,0.25)] hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7U9mLGc7xt8Pnn1T8-PORL-Ht8ytC3t4HPjvq5g-Dl9W654WJeGZiDA7-wxI9Pna__Z9Onb7tcNpMAn5Htjx1OLdLHGRRcD82Vtmd8rBgjhNGUADsqMfGzQEoS6tkUSIEOK1BPCYo2kgrubmwg7P0ckJmddx52wg6N9Vy4DbVVsCqLO1lhQ6qPj3NgTIT_axuGXbNfdJEbbi5Ulo5F1nlWUrRu8rQVCEEXl2NDdTGwjhhjpRFc7OyURtVOSFM1yE0Uw"/>
+          <div class="absolute top-[10%] right-[0%] w-16 h-16 bg-white rounded-full shadow-lg flex items-center justify-center animate-[bounce_4s_infinite]">
+            <span class="material-symbols-outlined text-primary text-2xl">ac_unit</span>
+          </div>
+          <div class="absolute bottom-[20%] left-[0%] w-12 h-12 bg-white rounded-full shadow-md flex items-center justify-center animate-[bounce_5s_infinite_0.5s]">
+            <span class="material-symbols-outlined text-tertiary-container text-xl">star</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── BENEFITS SECTION ── -->
+<div id="benefits" class="w-full bg-background font-body-md text-on-surface">
+  <section class="relative w-full overflow-hidden bg-surface-container-low pt-section-gap pb-section-gap px-margin-mobile md:px-margin-desktop">
+    <div class="absolute top-0 right-0 w-3/4 h-[80%] bg-gradient-to-bl from-primary-fixed-dim/20 to-transparent blur-[120px] rounded-full mix-blend-multiply pointer-events-none -translate-y-1/4 translate-x-1/4"></div>
+    <div class="relative z-10 max-w-container-max mx-auto flex flex-col md:flex-row items-center gap-section-gap">
+      <div class="w-full md:w-1/2 flex flex-col items-start gap-gutter relative">
+        <span class="font-label-md text-label-md text-secondary uppercase tracking-widest flex items-center gap-4">
+          <span class="w-8 h-px bg-secondary opacity-50 block"></span>
+          The Experience
+        </span>
+        <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface leading-tight max-w-xl">
+          Refreshment Rooted in <span class="text-primary">Tradition</span>, Crafted for Now.
+        </h2>
+        <p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg mt-4 mb-8">
+          Every sip of Amul Kool Rose is a journey. We blend the delicate essence of real rose petals with rich, creamy milk to deliver an indulgence that chills the body and warms the soul.
+        </p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full">
+          <div class="bg-surface rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow group flex flex-col gap-4">
+            <div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+              <span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings: 'FILL' 1;">spa</span>
+            </div>
+            <div>
+              <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Real Rose Essence</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">Infused with natural extracts from hand-picked roses for an authentic, floral aroma.</p>
+            </div>
+          </div>
+          <div class="bg-surface rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow group flex flex-col gap-4">
+            <div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+              <span class="material-symbols-outlined text-secondary text-2xl" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+            </div>
+            <div>
+              <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Pure Milk Goodness</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">Sourced from the finest dairy, providing essential calcium and a rich, creamy texture.</p>
+            </div>
+          </div>
+          <div class="bg-surface rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow group flex flex-col gap-4 sm:col-span-2">
+            <div class="w-12 h-12 rounded-full bg-tertiary-container flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+              <span class="material-symbols-outlined text-on-tertiary-container text-2xl" style="font-variation-settings: 'FILL' 1;">ac_unit</span>
+            </div>
+            <div>
+              <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Served Chilled</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">Designed to be consumed cold, delivering instant, revitalizing refreshment on a warm day.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w-full md:w-1/2 relative flex justify-center items-center group">
+        <div class="absolute w-[110%] aspect-square bg-gradient-to-tr from-surface to-primary-fixed-dim/40 rounded-full scale-90 group-hover:scale-95 transition-transform duration-700 ease-in-out opacity-60"></div>
+        <div class="relative w-full max-w-md aspect-[4/5] rounded-[32px] overflow-hidden shadow-xl z-10 transform md:rotate-2 hover:rotate-0 transition-transform duration-500 ease-out">
+          <img class="w-full h-full object-cover" alt="Rose milk being poured over ice" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuBXsoJH4gU9GfLSbRrJCUTRGVn9tyONFn8IZgNk5Zd_sh8AwE6c5RTU81jXf6OJtinxjHvHUFZYRWul2BU8p_3VsAfHktbjE9hQ-zvOQx-QzQocKCxIbIMIJEE3japyWamlZ5l_WjEGS5dR4c3mkhA3VkoWcunalXIN_f7vio0stIBKeQGneAypE10MuZDA2Krf4SRXbjawZhJsOsFMkmKjd_SVMWcvcu8mPnnxe8pdgrI3JtUUaI"/>
+          <div class="absolute bottom-6 left-6 bg-surface/80 backdrop-blur-md px-6 py-3 rounded-full flex items-center gap-3 shadow-lg group-hover:-translate-y-2 transition-transform duration-300 border border-outline-variant/30">
+            <span class="w-3 h-3 rounded-full bg-primary animate-pulse"></span>
+            <span class="font-label-md text-label-md text-on-surface tracking-wide">Best Served Cold</span>
+          </div>
+        </div>
+        <div class="absolute -right-8 top-1/4 w-24 h-24 bg-surface rounded-full shadow-md flex items-center justify-center animate-[bounce_6s_infinite] hidden lg:flex">
+          <span class="material-symbols-outlined text-secondary text-4xl" style="font-variation-settings: 'FILL' 1;">local_florist</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="w-full h-px bg-gradient-to-r from-transparent via-outline-variant/50 to-transparent"></div>
+</div>
+
+<!-- ── STORE LOCATOR SECTION ── -->
+<div id="store" class="w-full bg-background font-body-md text-on-surface">
+  <div class="flex flex-col w-full bg-surface-container-lowest">
+    <section class="w-full relative px-margin-desktop py-section-gap overflow-hidden">
+      <div class="absolute -top-40 -right-40 w-96 h-96 bg-primary/5 rounded-full blur-[100px] pointer-events-none"></div>
+      <div class="absolute bottom-20 -left-20 w-80 h-80 bg-tertiary/5 rounded-full blur-[80px] pointer-events-none"></div>
+      <div class="max-w-container-max mx-auto relative z-10 flex flex-col items-center text-center mb-16">
+        <span class="font-label-md text-label-md text-primary uppercase tracking-[0.2em] mb-4">Find Your Refreshment</span>
+        <h2 class="font-headline-lg text-headline-lg text-on-surface mb-6 max-w-2xl">Locate Amul Kool Near You</h2>
+        <p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">Whether you're craving a chilled rose petal milk on the go or stocking up for the week, finding your favorite flavor is just a tap away.</p>
+      </div>
+      <div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+        <div class="lg:col-span-4 flex flex-col gap-6">
+          <div class="bg-surface p-6 rounded-2xl shadow-sm border border-outline-variant/10">
+            <h3 class="font-headline-md text-headline-md text-on-surface mb-6 flex items-center gap-3">
+              <span class="material-symbols-outlined text-primary">storefront</span>
+              Retail Partners
+            </h3>
+            <ul class="flex flex-col gap-4">
+              <li class="flex items-center justify-between pb-4 border-b border-outline-variant/20">
+                <div class="flex flex-col">
+                  <span class="font-label-md text-label-md text-on-surface">Reliance Smart</span>
+                  <span class="font-body-md text-body-md text-on-surface-variant text-sm mt-1">Supermarkets &amp; Hypermarts</span>
+                </div>
+                <span class="material-symbols-outlined text-outline">chevron_right</span>
+              </li>
+              <li class="flex items-center justify-between pb-4 border-b border-outline-variant/20">
+                <div class="flex flex-col">
+                  <span class="font-label-md text-label-md text-on-surface">D-Mart</span>
+                  <span class="font-body-md text-body-md text-on-surface-variant text-sm mt-1">Everyday Needs Store</span>
+                </div>
+                <span class="material-symbols-outlined text-outline">chevron_right</span>
+              </li>
+              <li class="flex items-center justify-between pb-4 border-b border-outline-variant/20">
+                <div class="flex flex-col">
+                  <span class="font-label-md text-label-md text-on-surface">Amul Parlours</span>
+                  <span class="font-body-md text-body-md text-on-surface-variant text-sm mt-1">Exclusive Outlets</span>
+                </div>
+                <span class="material-symbols-outlined text-outline">chevron_right</span>
+              </li>
+              <li class="flex items-center justify-between">
+                <div class="flex flex-col">
+                  <span class="font-label-md text-label-md text-on-surface">Local Convenience</span>
+                  <span class="font-body-md text-body-md text-on-surface-variant text-sm mt-1">Select neighborhood stores</span>
+                </div>
+                <span class="material-symbols-outlined text-outline">chevron_right</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="lg:col-span-8 h-[600px] w-full rounded-3xl overflow-hidden shadow-md relative group">
+          <div class="absolute inset-0 w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-[1.02]" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBrgDtdsPJhM71Lgrc2R8NnXSU5aigntlKwLxrrcm1-j3N0mfDVVPsnHs-sVmiC4uyKpY9dNWx1kquH2my0N7aPoHVVMYAaTKl__LelFIeVZw7Zwy0GTlBczSAxJCbwiyd0tn8Fd0XJgpIBs0WE5Y_3YMG5Yh3RaXac_7R5SnZU6Pc1n62DvZtSbymFx-KVs_vyXHNCdTISRdy2z48U5aymhQGfRGODKrdYd5irRrLvuVuqTlG6cTQj')"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-surface-container-highest/80 via-transparent to-transparent pointer-events-none"></div>
+          <div class="absolute top-6 left-6 bg-surface/90 backdrop-blur-md px-4 py-3 rounded-xl shadow-lg border border-surface-container-lowest/50 flex items-center gap-3">
+            <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center">
+              <span class="material-symbols-outlined text-primary">my_location</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-label-sm text-label-sm text-on-surface-variant">Current Location</span>
+              <span class="font-label-md text-label-md text-on-surface">Detecting nearest stores...</span>
+            </div>
+          </div>
+          <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex items-center gap-2 bg-surface px-6 py-3 rounded-full shadow-lg border border-outline-variant/10 whitespace-nowrap">
+            <span class="w-3 h-3 bg-primary rounded-full animate-pulse"></span>
+            <span class="font-label-md text-label-md text-on-surface">144 Stores within 5km</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="w-full bg-surface-container py-section-gap">
+      <div class="max-w-container-max mx-auto px-margin-desktop">
+        <div class="flex flex-col md:flex-row items-center justify-between mb-12">
+          <div class="flex flex-col mb-8 md:mb-0">
+            <h2 class="font-headline-md text-headline-md text-on-surface mb-2">Order Online</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant">Get chilled Amul Kool delivered to your doorstep in minutes.</p>
+          </div>
+          <button class="bg-primary text-on-primary px-8 py-4 rounded-full font-label-md text-label-md hover:bg-on-primary-fixed-variant transition-all shadow-[0_4px_14px_0_rgba(164,48,115,0.39)] hover:shadow-[0_6px_20px_rgba(164,48,115,0.23)] hover:-translate-y-1">
+            View All Delivery Options
+          </button>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-surface p-8 rounded-3xl shadow-sm hover:shadow-md transition-shadow group flex flex-col items-center text-center cursor-pointer">
+            <div class="w-20 h-20 bg-primary/5 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary/10 transition-colors">
+              <span class="material-symbols-outlined text-4xl text-primary">two_wheeler</span>
+            </div>
+            <h4 class="font-headline-md text-headline-md text-on-surface mb-3">Swiggy Instamart</h4>
+            <p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Delivery in 10-15 minutes across major cities.</p>
+            <span class="font-label-md text-label-md text-primary flex items-center gap-1 group-hover:gap-2 transition-all">Order Now <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+          </div>
+          <div class="bg-surface p-8 rounded-3xl shadow-sm hover:shadow-md transition-shadow group flex flex-col items-center text-center cursor-pointer">
+            <div class="w-20 h-20 bg-secondary/5 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-secondary/10 transition-colors">
+              <span class="material-symbols-outlined text-4xl text-secondary">shopping_bag</span>
+            </div>
+            <h4 class="font-headline-md text-headline-md text-on-surface mb-3">Blinkit</h4>
+            <p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Groceries and Amul Kool in minutes.</p>
+            <span class="font-label-md text-label-md text-secondary flex items-center gap-1 group-hover:gap-2 transition-all">Order Now <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+          </div>
+          <div class="bg-surface p-8 rounded-3xl shadow-sm hover:shadow-md transition-shadow group flex flex-col items-center text-center cursor-pointer">
+            <div class="w-20 h-20 bg-tertiary/5 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-tertiary/10 transition-colors">
+              <span class="material-symbols-outlined text-4xl text-tertiary">local_mall</span>
+            </div>
+            <h4 class="font-headline-md text-headline-md text-on-surface mb-3">Zepto</h4>
+            <p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Lightning fast delivery of chilled beverages.</p>
+            <span class="font-label-md text-label-md text-tertiary flex items-center gap-1 group-hover:gap-2 transition-all">Order Now <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- ── SHARED FOOTER ──────────────────────────────────────────────── -->
+<footer class="w-full bg-surface-container-low mt-section-gap pt-section-gap pb-gutter font-body-md">
+  <div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter">
+    <div class="col-span-1">
+      <div class="flex items-center gap-2 mb-6">
+        <span class="font-headline-md text-headline-md text-primary">Amul Kool</span>
+      </div>
+      <p class="text-on-surface-variant font-body-md text-body-md">Indulge in the refreshing taste of pure, chilled delight. A legacy of taste, modernized for you.</p>
+    </div>
+    <div class="col-span-1">
+      <h4 class="font-label-md text-label-md text-on-surface mb-6 uppercase tracking-widest">Quick Links</h4>
+      <ul class="space-y-4">
+        <li class="text-on-surface-variant hover:text-primary cursor-pointer transition-colors">Contact Us</li>
+        <li class="text-on-surface-variant hover:text-primary cursor-pointer transition-colors">Store Locator</li>
+        <li class="text-on-surface-variant hover:text-primary cursor-pointer transition-colors">Privacy Policy</li>
+      </ul>
+    </div>
+    <div class="col-span-1">
+      <h4 class="font-label-md text-label-md text-on-surface mb-6 uppercase tracking-widest">Social</h4>
+      <div class="flex gap-4">
+        <span class="material-symbols-outlined text-secondary cursor-pointer hover:text-primary">share</span>
+        <span class="material-symbols-outlined text-secondary cursor-pointer hover:text-primary">public</span>
+        <span class="material-symbols-outlined text-secondary cursor-pointer hover:text-primary">groups</span>
+      </div>
+    </div>
+    <div class="col-span-1">
+      <h4 class="font-label-md text-label-md text-on-surface mb-6 uppercase tracking-widest">Newsletter</h4>
+      <div class="flex gap-2">
+        <input class="bg-surface border border-outline-variant px-4 py-2 rounded-lg w-full focus:outline-none focus:border-primary" placeholder="Enter email" type="email"/>
+        <button class="bg-secondary text-on-secondary px-4 py-2 rounded-lg material-symbols-outlined">send</button>
+      </div>
+    </div>
+  </div>
+  <div class="max-w-container-max mx-auto px-margin-desktop border-t border-outline-variant/10 mt-section-gap pt-8 text-center text-on-surface-variant font-label-sm text-label-sm">
+    © 2024 GCMMF Ltd. (Amul). All rights reserved.
+  </div>
+</footer>
+
+<script>
+  // Scroll-reveal for microsite benefit cards
+  document.addEventListener("DOMContentLoaded", () => {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('opacity-100', 'translate-y-0');
+          entry.target.classList.remove('opacity-0', 'translate-y-8');
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.bg-surface.rounded-xl').forEach((el, index) => {
+      el.classList.add('opacity-0', 'translate-y-8', 'transition-all', 'duration-700', 'ease-out');
+      el.style.transitionDelay = `${index * 150}ms`;
+      observer.observe(el);
+    });
+  });
+</script>
+
+</body>
+</html>
